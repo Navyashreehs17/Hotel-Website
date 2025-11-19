@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% load static %} <!-- Load static files for images -->
+
+{% block title %}Lakshmi Tiffins - Home{% endblock %}
+
+{% block content %}
+<!-- Main Content -->
+<main>
+    <!-- Logo Section -->
+    <div class="logo-container">
+        <img src="{% static 'images/logoooo.jpg' %}" alt="Lakshmi Tiffins Logo" class="logo">
+    </div>
+    
+    <!-- Company Info -->
+    <h1 class="company-name">Lakshmi Tiffins</h1>
+    <h2 class="subtitle">Since 1998</h2>
+    <h4 class="subtitle2">Bengaluru, Karnataka</h4>
+    
+    <!-- Navigation Buttons -->
+    <section class="buttons-section">
+        <div class="button-container">
+            <button onclick="location.href='{% url 'about' %}'">About Us</button>
+            <button onclick="location.href='{% url 'services' %}'">Our Services</button>
+            <button onclick="location.href='{% url 'menu' %}'">Menu</button>
+            <button onclick="location.href='{% url 'contact' %}'">Contact Us</button>
+        </div>
+    </section>
+</main>
+{% endblock %}

@@ -1,0 +1,134 @@
+{% extends 'base.html' %}
+
+{% block title %}Our Services - Lakshmi Tiffins{% endblock %}
+
+{% block content %}
+<main>
+    <header>
+        <!-- Logo on the left -->
+        <div class="left-container">
+            <div class="logo-container">
+                <img src="logoooo.jpg" alt="Lakshmi Tiffins Logo" />
+            </div>
+    
+            <!-- Company Name -->
+            <div class="companyname">Lakshmi Tiffins</div>
+        </div>
+    
+        <!-- Navigation Links -->
+        <nav>
+            <a href="{% url 'about' %}">About Us</a>
+            <a href="{% url 'services' %}">Our Services</a>
+            <a href="{% url 'menu' %}">Menu</a>
+            <a href="{% url 'contact' %}">Contact Us</a>
+        </nav>
+    </header>
+
+    <style>
+        /* Importing Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400&family=Montserrat:wght@500&display=swap');
+        
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+            background-color: #7ae453;
+            color: #000;
+            font-family: 'Cinzel', serif;
+            width: 100%;
+            height: 30px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            padding-right: 30px;
+        }
+
+        /* Logo */
+        .left-container {
+            display: flex;
+            align-items: center;
+        }
+        .logo-container img {
+            background: transparent;
+            width: 40px;
+            height: auto;
+            margin-right: 15px;
+        }
+
+        /* Company name */
+        .companyname {
+            font-size: 20px;
+            text-align: left;
+            font-weight: bold;
+            color: #000;
+            margin-right: 20px;
+        }
+
+        /* Navigation links */
+        nav {
+            display: flex;
+            gap: 20px;
+            margin-right: 30px;
+        }
+
+        nav a {
+            color: #000;
+            font-size: 16px;
+            font-weight: bold;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        nav a:hover {
+            color: #7ae453;
+        }
+
+        /* Creative Box Styles */
+        .services-section {
+            padding: 40px;
+            background-color: #f8f8f8;
+            color: #333;
+            border-radius: 10px;
+            margin: 40px auto;
+            max-width: 1000px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.5s ease;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .services-section:hover {
+            background-color: #e2f7d3;
+        }
+
+        .section-title {
+            font-size: 2.5em;
+            color: #7ae453;
+            margin-bottom: 20px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        p {
+            font-size: 1.2em;
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+
+    <section class="services-section">
+        <h3 class="section-title">OUR SERVICES</h3>
+        <p style="text-align: justify;">Welcome to Lakshmi Tiffins, your trusted catering partner for housewarming, baby shower, and small functions in and around KR Puram, Bangalore. We specialize in providing personalized, high-quality catering services that elevate your celebrations with delicious, thoughtfully prepared dishes. Whether you're hosting a cozy housewarming, a joyful baby shower, or any small function, we ensure your event is memorable for both you and your guests. A housewarming is a time to celebrate new beginnings and a fresh chapter in life. At Lakshmi Tiffins, we offer a variety of traditional and modern menu options that bring warmth to your gathering. Our dishes range from snacks to full-course meals, all tailored to suit your preferences. We take pride in using fresh, locally sourced ingredients to create a feast that reflects the spirit of the occasion.</p>
+        
+        <p style="text-align: justify;">Celebrate the arrival of a new member in your family with a delightful spread that adds to the joy of the occasion. Whether you’re looking for light bites, nutritious meals, or a lavish buffet, Lakshmi Tiffins ensures that your baby shower is filled with flavors that delight your guests. We customize our menus to fit your theme, ensuring every dish is prepared with care and attention. Whether it’s a birthday party, anniversary celebration, or any intimate gathering, we offer catering services that fit your needs perfectly. From traditional South Indian cuisine to global flavors, our team is dedicated to making your event special. We understand that each function is unique, so we work with you to create a menu that reflects your style and preferences.</p>
+    </section>
+</main>
+
+{% endblock %}
+
+{% block styles %}
+<style>
+    /* Further Custom Styles */
+    p {
+        font-size: 1.2em;
+    }
+</style>
+{% endblock %}

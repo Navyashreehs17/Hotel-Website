@@ -1,0 +1,207 @@
+{% extends 'base.html' %}
+{% load static %} <!-- Load static files -->
+
+{% block title %}Menu - Lakshmi Tiffins{% endblock %}
+
+{% block content %}
+<main>
+    <header>
+        <!-- Logo on the left -->
+        <div class="left-container">
+            <div class="logo-container">
+                <img src="{% static 'images/logoooo.jpg' %}" alt="Lakshmi Tiffins Logo" />
+            </div>
+    
+            <!-- Company Name -->
+            <div class="companyname">Lakshmi Tiffins</div>
+        </div>
+    
+        <!-- Navigation Links -->
+        <nav>
+            <a href="{% url 'about' %}">About Us</a>
+            <a href="{% url 'services' %}">Our Services</a>
+            <a href="{% url 'menu' %}">Menu</a>
+            <a href="{% url 'contact' %}">Contact Us</a>
+        </nav>
+    </header>
+
+    <style>
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+            background-color: #7ae453;
+            color: #000;
+            font-family: 'Cinzel', serif;
+            width: 100%;
+            height: 30px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+
+        .left-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-container img {
+            background: transparent;
+            width: 40px;
+            height: auto;
+            margin-right: 15px;
+        }
+
+        .companyname {
+            font-size: 20px;
+            font-weight: bold;
+            color: #000;
+            margin-right: 20px;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #000;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #7ae453;
+        }
+
+        /* Menu Section */
+        .menu-section {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 50px 10px;
+            background-color: #f8f8f8;
+            margin: 80px auto;
+            max-width: 1200px;
+            overflow-y: auto;
+        }
+
+        .menu-item {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .menu-item img {
+    width: 100%; /* Makes the image stretch to fill the container */
+    height: 200px; /* Fixed height for all images */
+    object-fit: cover; /* Ensures images maintain aspect ratio while filling the space */
+    border-radius: 10px; /* Keeps your existing rounded corners */
+}
+
+
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .menu-item h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5em;
+            margin-top: 15px;
+            text-align: center;
+            color: #7ae453;
+        }
+
+        .menu-item p {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.2em;
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+
+    <!-- Menu Section -->
+    <section class="menu-section">
+        <div class="menu-item">
+            <img src="{% static 'images/palau.jpg' %}" alt="Palau" />
+            <h4>Palau</h4>
+            <p>flavorful, spiced rice dish with vegetables</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/lemon.jpg' %}" alt="Lemon Rice" />
+            <h4>Lemon Rice</h4>
+            <p>Fragrant, tangy rice with a zesty lemon flavour</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/meal.jpg' %}" alt="Meals" />
+            <h4>Meals</h4>
+            <p>Delicious, wholesome meals crafted for every occasion</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/dosa.jpg' %}" alt="Masala Dosa" />
+            <h4>Masala Dosa</h4>
+            <p>Crispy, flavorful Masala Dosa with spicy potato filling</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/idli.jpg' %}" alt="Idli" />
+            <h4>Idli</h4>
+            <p>Fluffy, fresh idlis served with authentic flavors</p>
+        </div>
+        
+        
+        <div class="menu-item">
+            <img src="{% static 'images/pongal.jpg' %}" alt="Pongal" />
+            <h4>Pongal</h4>
+            <p>Warm, savory Pongal with a perfect aromatic touch</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/obattu.jpg' %}" alt="Obattu" />
+            <h4>Obattu</h4>
+            <p>Soft and sweet dish,with ghee</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/puliwogre.jpg' %}" alt="Puliwogre" />
+            <h4>Puliwogre</h4>
+            <p>Tangy tamarind rice with spices, a flavorful delight</p>
+        </div>
+        
+        <div class="menu-item">
+            <img src="{% static 'images/poori.jpg' %}" alt="Poori" />
+            <h4>Poori</h4>
+            <p>Crispy, golden poori served with flavorful accompaniments</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/chapathi.jpg' %}" alt="Chapathi" />
+            <h4>Chapathi</h4>
+            <p>Soft, freshly made chapattis for a delightful meal</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/vada.jpg' %}" alt="Udhin Vada" />
+            <h4>Udhin Vada</h4>
+            <p>Crispy, golden vada, perfect with chutney and sambar</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/mosranna.jpg' %}" alt="Curd Rice" />
+            <h4>Curd Rice</h4>
+            <p>Creamy, cooling rice mixed with pomegranate.</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/bajji.jpg' %}" alt="Bajji" />
+            <h4>Bajji</h4>
+            <p>Crunchy, savory bajji, a perfect snack ndelight</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/tea.jpg' %}" alt="Coffee and Tea" />
+            <h4>Coffee and Tea</h4>
+            <p>Refreshing tea and coffee, the perfect beverage pair</p>
+        </div>
+        <div class="menu-item">
+            <img src="{% static 'images/tomato.jpg' %}" alt="Tomato Bath" />
+            <h4>Tomato Bath</h4>
+            <p>A hot,flavorful,tangy rice dish with tomatoes</p>
+        </div>
+        
+    </section>
+</main>
+{% endblock %}
